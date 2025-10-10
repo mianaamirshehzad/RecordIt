@@ -39,7 +39,8 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "android.permission.READ_EXTERNAL_STORAGE",
         "android.permission.FOREGROUND_SERVICE",
-        "android.permission.WAKE_LOCK"
+        "android.permission.WAKE_LOCK",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
       ],
       "buildType": "apk"
     },
@@ -53,6 +54,11 @@
           "microphonePermission": "Allow $(PRODUCT_NAME) to access your microphone for call recording."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ad292d0b-900a-4315-86cf-4bebd67f9cd5"
+      }
+    }
   }
 }
